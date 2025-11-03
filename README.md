@@ -42,5 +42,5 @@ The script creates **two figures** that match the layout shown in the screenshot
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/your-username/continuous-time-signals.git
+   git clone https://github.com/HammadKhalid75/week2-signals-matlabb.git
    cd continuous-time-signals
